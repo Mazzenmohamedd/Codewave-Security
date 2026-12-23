@@ -18,6 +18,8 @@ We listed what the company needs to protect, ran two attacks in an isolated lab,
 7. [What is left](#7-what-is-left)
 8. [Files in this repository](#8-files-in-this-repository)
 
+**Tools used:** VMware Workstation, Kali Linux, SEToolkit, Apache2, Windows 10, Windows Server 2019 (file server) and Windows Server 2022 (Active Directory).
+
 ## 1. The company
 
 ![Organization chart](images/organization-chart.png)
